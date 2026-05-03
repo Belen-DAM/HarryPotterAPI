@@ -1,0 +1,159 @@
+body {
+    font-family: "Cinzel", serif;
+    background-color: #1a0a2e;
+    color: #f0ebe0;
+    min-height: 100vh;
+}
+
+/* --- Header --- */
+
+.header {
+    background-color: #2d1b4e;
+    border-bottom: 2px solid #3d2a6e;
+    padding: 15px 30px;
+}
+
+.header_content {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.header_logo {
+    font-family: "Cinzel", serif;
+    font-size: 22px;
+    color: #c9a84c;
+    letter-spacing: 2px;
+}
+
+/* ---Panel Navegación --- */
+
+.header_nav ul {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.header_nav a {
+    font-family: "Lato", sans-serif;
+    font-size: 14px;
+    color: #9988bb;
+    padding: 6px 14px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s;
+}
+
+.header_nav a:hover {
+    color: #c9a84c;
+}
+
+.header_nav a.activo {
+    color: #c9a84c;
+    border-bottom-color: #c9a84c;
+}
+
+/* --- Botón volver --- */
+
+.btn_volver {
+    font-family: "Lato", sans-serif;
+    font-size: 14px;
+    color: #9988bb;
+    transition: color 0.2s;
+}
+
+.btn_volver:hover {
+    color: #c9a84c;
+}
+
+/* --- Contenido general --- */
+
+.contenido {
+    max-width: 1300px;
+    margin: 30px auto 80px auto;
+    padding: 0 30px;
+}
+
+/* --- Botón dorado --- */
+
+.btn_dorado {
+    border: 1px solid #c9a84c;
+    color: #c9a84c;
+    background-color: transparent;
+    padding: 9px 22px;
+    font-family: "Cinzel", serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.btn_dorado:hover {
+    background-color: #c9a84c;
+    color: #1a0a2e;
+}
+
+/* --- Botón gris --- */
+
+.btn_gris {
+    border: 1px solid #3d2a6e;
+    color: #9988bb;
+    background-color: transparent;
+    padding: 9px 18px;
+    font-family: "Lato", sans-serif;
+    font-size: 13px;
+    transition: border-color 0.2s, color 0.2s;
+}
+
+.btn_gris:hover {
+    border-color: #9988bb;
+    color: #f0ebe0;
+}
+
+/* --- Texto de carga --- */
+
+.texto_carga {
+    font-family: "Lato", sans-serif;
+    color: #9988bb;
+    font-size: 14px;
+    padding: 50px;
+    text-align: center;
+    grid-column: 1 / -1;
+}
+
+/* --- Ocultar --- */
+
+.oculto {
+    display: none;
+}
+
+/* ==============================
+   RESPONSIVE
+   ============================== */
+
+@media (max-width: 768px) {
+    .header {
+        padding: 14px 16px;
+    }
+
+    .header_content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .header_nav ul {
+        gap: 5px;
+    }
+
+    .header_nav a {
+        font-size: 13px;
+        padding: 5px 10px;
+    }
+
+    .contenido {
+        padding: 0 16px;
+        margin-top: 20px;
+    }
+}

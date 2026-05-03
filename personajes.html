@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>El Mundo Mágico — Personajes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Lato:wght@300;400&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/comun.css" />
+    <link rel="stylesheet" href="css/lista.css" />
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header_content">
+            <a href="index.html" class="header_logo">⚡ El Mundo Mágico</a>
+            <nav class="header_nav">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="personajes.html" class="activo">Personajes</a></li>
+                    <li><a href="hechizos.html">Hechizos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenido">
+
+        <div class="buscador_wrap">
+            <input type="text" id="buscador" class="buscador" placeholder="Buscar personaje..." />
+        </div>
+
+        <section class="crud_seccion">
+            <button id="btn_abrir_form" class="btn_dorado">+ Añadir personaje</button>
+
+            <div id="formulario" class="formulario oculto">
+                <h2 id="form_titulo">Nuevo personaje</h2>
+                <input type="hidden" id="form_indice" />
+                <div class="form_campos">
+                    <label>Nombre
+                        <input type="text" id="form_nombre" placeholder="Nombre del personaje" />
+                    </label>
+                    <label>Casa
+                        <input type="text" id="form_casa" placeholder="Gryffindor, Slytherin..." />
+                    </label>
+                    <label>Actor o actriz
+                        <input type="text" id="form_actor" placeholder="Nombre del actor" />
+                    </label>
+                    <label>URL de imagen
+                        <input type="text" id="form_imagen" placeholder="https://..." />
+                    </label>
+                </div>
+                <div class="form_botones">
+                    <button id="btn_guardar" class="btn_dorado">Guardar</button>
+                    <button id="btn_cancelar" class="btn_gris">Cancelar</button>
+                </div>
+                <p id="form_mensaje" class="form_mensaje"></p>
+            </div>
+        </section>
+
+        <section class="tarjetas_grid" id="lista">
+            <p class="texto_carga">Cargando personajes...</p>
+        </section>
+
+    </main>
+
+    <script src="js/personajes.js"></script>
+</body>
+
+</html>

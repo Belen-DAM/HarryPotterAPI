@@ -1,0 +1,121 @@
+.intro {
+    text-align: center;
+    padding: 60px 30px 40px 30px;
+}
+
+.intro_rayo {
+    font-size: 50px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.intro_titulo {
+    font-family: "Cinzel", serif;
+    font-size: 50px;
+    color: #c9a84c;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.intro_subtitulo {
+    font-family: "Lato", sans-serif;
+    font-size: 18px;
+    color: #9988bb;
+    margin-bottom: 10px;
+    font-weight: 300;
+}
+
+.intro_texto {
+    font-family: "Lato", sans-serif;
+    font-size: 15px;
+    color: #9988bb;
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+    font-weight: 300;
+    line-height: 1.8;
+}
+
+/* --- Tarjetas de sección --- */
+
+.secciones_grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.seccion_card {
+    background-color: #221240;
+    border: 1px solid #3d2a6e;
+    border-radius: 8px;
+    padding: 35px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    transition: border-color 0.2s, background-color 0.2s;
+    cursor: pointer;
+}
+
+.seccion_card:hover {
+    border-color: #c9a84c;
+    background-color: #2d1b4e;
+}
+
+.seccion_card_emoji {
+    font-size: 40px;
+}
+
+.seccion_card_titulo {
+    font-family: "Cinzel", serif;
+    font-size: 18px;
+    color: #c9a84c;
+    letter-spacing: 1px;
+}
+
+.seccion_card_texto {
+    font-family: "Lato", sans-serif;
+    font-size: 14px;
+    color: #9988bb;
+    font-weight: 300;
+    line-height: 1.6;
+}
+
+.seccion_card_btn {
+    margin-top: 10px;
+    border: 1px solid #c9a84c;
+    color: #c9a84c;
+    background-color: transparent;
+    padding: 8px 20px;
+    font-family: "Cinzel", serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: background-color 0.2s, color 0.2s;
+    border-radius: 4px;
+}
+
+.seccion_card:hover .seccion_card_btn {
+    background-color: #c9a84c;
+    color: #1a0a2e;
+}
+
+/* ==============================
+   RESPONSIVE
+   ============================== */
+
+@media (max-width: 768px) {
+    .secciones_grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .intro_titulo {
+        font-size: 35px;
+    }
+
+    .secciones_grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+    }
+}

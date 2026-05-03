@@ -1,0 +1,267 @@
+/* --- Buscador --- */
+
+.buscador_wrap {
+    margin-bottom: 30px;
+}
+
+.buscador {
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid #3d2a6e;
+    padding: 7px 0;
+    color: #f0ebe0;
+    font-family: "Lato", sans-serif;
+    font-size: 15px;
+    width: 280px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.buscador::placeholder {
+    color: #9988bb;
+}
+
+.buscador:focus {
+    border-bottom-color: #c9a84c;
+}
+
+/* --- Formulario CRUD --- */
+
+.crud_seccion {
+    margin-bottom: 30px;
+}
+
+.formulario {
+    background-color: #221240;
+    border: 1px solid #3d2a6e;
+    padding: 25px;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+.formulario h2 {
+    font-family: "Cinzel", serif;
+    font-size: 18px;
+    color: #c9a84c;
+    margin-bottom: 20px;
+}
+
+.form_campos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.form_campos label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-family: "Lato", sans-serif;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #9988bb;
+}
+
+.form_campos input {
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid #3d2a6e;
+    padding: 6px 0;
+    color: #f0ebe0;
+    font-family: "Lato", sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.form_campos input:focus {
+    border-bottom-color: #c9a84c;
+}
+
+.form_botones {
+    display: flex;
+    gap: 10px;
+}
+
+.form_mensaje {
+    margin-top: 10px;
+    font-family: "Lato", sans-serif;
+    font-size: 13px;
+    color: #c9a84c;
+    min-height: 20px;
+}
+
+/* --- Grid de tarjetas --- */
+
+.tarjetas_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+/* --- Tarjeta --- */
+
+.tarjeta {
+    background-color: #221240;
+    border: 1px solid #3d2a6e;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.tarjeta:hover {
+    border-color: #c9a84c;
+    transform: translateY(-5px);
+}
+
+/* ---Imagen--- */
+
+.tarjeta_imagen {
+    height: 240px;
+    background-color: #130a22;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.tarjeta_imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+}
+
+.tarjeta_emoji {
+    font-size: 60px;
+    opacity: 0.3;
+}
+
+/*--- Texto--- */
+
+.tarjeta_cuerpo {
+    padding: 18px;
+}
+
+.tarjeta_etiqueta {
+    font-family: "Lato", sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #c9a84c;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.tarjeta_titulo {
+    font-family: "Cinzel", serif;
+    font-size: 17px;
+    color: #f0ebe0;
+    margin-bottom: 12px;
+    line-height: 1.3;
+}
+
+.tarjeta_dato {
+    font-family: "Lato", sans-serif;
+    font-size: 13px;
+    color: #9988bb;
+    margin-bottom: 4px;
+}
+
+.tarjeta_dato span {
+    color: #f0ebe0;
+}
+
+/*--- Botones editar y eliminar--- */
+
+.tarjeta_botones {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-top: 1px solid #3d2a6e;
+    margin-top: 15px;
+}
+
+.btn_editar,
+.btn_eliminar {
+    padding: 9px;
+    font-family: "Lato", sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.btn_editar {
+    color: #c9a84c;
+}
+
+.btn_eliminar {
+    color: #9988bb;
+    border-left: 1px solid #3d2a6e;
+}
+
+.btn_editar:hover {
+    background-color: rgba(201, 168, 76, 0.1);
+    color: #e8c97a;
+}
+
+.btn_eliminar:hover {
+    background-color: rgba(180, 40, 40, 0.1);
+    color: #e05555;
+}
+
+/* ---Colores por casa ---*/
+
+.casa-Gryffindor { color: #e8534a; }
+.casa-Slytherin  { color: #4caf7d; }
+.casa-Hufflepuff { color: #f0c040; }
+.casa-Ravenclaw  { color: #6b9de8; }
+
+/*--- Título de sección ---*/
+
+.seccion_subtitulo {
+    font-family: "Cinzel", serif;
+    font-size: 22px;
+    color: #c9a84c;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #3d2a6e;
+    letter-spacing: 1px;
+}
+
+/* ==============================
+   RESPONSIVE
+   ============================== */
+
+@media (max-width: 768px) {
+    .tarjetas_grid {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+
+    .tarjetas_grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .tarjeta_imagen {
+        height: 180px;
+    }
+
+    .tarjeta_titulo {
+        font-size: 14px;
+    }
+
+    .buscador {
+        width: 100%;
+    }
+
+    .form_campos {
+        grid-template-columns: 1fr;
+    }
+
+    .tarjetas_grid {
+        grid-template-columns: 1fr;
+    }
+}
